@@ -67,12 +67,12 @@ export const workList: WorkData[] = [
         title: "Independent Admission Portal, Public University in Jakarta",
         desc: "Worked solo across the full stack — frontend and backend — to build the admission and re-registration system for prospective students applying through the university's independent entry pathway. Designed the entire UI in Figma before writing a line of code.",
         role: "Solo Full-Stack Engineer",
-        tools: ["Figma", "NextJS", "PrismaORM"]
+        tools: ["Figma", "NextJS", "DrizzleORM"]
     }, {
         title: "Training Marketplace, University-Owned Enterprise (Bogor)",
-        desc: "Rebuilt the platform with Next.js and Prisma ORM, covering the full user journey — from browsing training programs to registration to automated certificate generation upon completion.",
+        desc: "Rebuilt the platform with Next.js and Drizzle ORM, covering the full user journey — from browsing training programs to registration to automated certificate generation upon completion.",
         role: "Fullstack Engineer",
-        tools: ["NextJS", "PrismaORM"],
+        tools: ["NextJS", "DrizzleORM"],
     }, {
         title: "Admin Dashboard for Training Marketplace (Bogor)",
         desc: "Built the internal admin system for managing transactions, financial reporting, employee KPIs, and day-to-day training administration — giving the operations team full control from a single dashboard.",

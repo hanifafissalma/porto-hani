@@ -48,7 +48,7 @@ export const Skills = () => {
                                 <p className="mono text-md text-[#6E6E6E] mb-3">&quot;backend&quot;: {"{"}</p>
                                 <div className="flex gap-2 flex-wrap pl-4">
                                     <span className="tag">LARAVEL</span>
-                                    <span className="tag">PRISMA ORM</span>
+                                    <span className="tag">Drizzle ORM</span>
                                     <span className="tag">POSTGRESQL</span>
                                     <span className="tag">REST API</span>
                                     <span className="tag">NEXTJS ROUTE HANDLERS</span>
